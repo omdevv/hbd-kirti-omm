@@ -175,7 +175,7 @@ button{min-height:44px;max-width:100%;touch-action:manipulation}
 /* Decorative Tabebuia canopy; independent of hero layout */
 .tabebuia-canopy{position:absolute;top:0;left:0;width:min(37vw,470px);height:auto;z-index:4;pointer-events:none;overflow:visible;transform-origin:0 0;animation:tabebuiaBreeze 9s ease-in-out infinite alternate}
 @keyframes tabebuiaBreeze{0%,100%{transform:rotate(-.7deg)}45%{transform:rotate(1.4deg)}70%{transform:rotate(.3deg)}}
-@media(max-width:600px){.tabebuia-canopy{width:min(43vw,22svh);opacity:.93}}
+@media(max-width:600px){.tabebuia-canopy{width:min(54vw,27.5svh);opacity:.93}}
 @media(prefers-reduced-motion:reduce){.tabebuia-canopy{animation:none}}
 
 .tb-falling-leaves{position:absolute;top:0;left:0;width:min(37vw,470px);height:100%;z-index:4;pointer-events:none;overflow:visible}.tb-drop{opacity:0;transform-box:fill-box;transform-origin:center;animation:tbLeafFall var(--duration) var(--delay) linear infinite}@keyframes tbLeafFall{0%{opacity:0;transform:translate(0,0) rotate(0deg)}7%{opacity:.85}28%{transform:translate(24px,23vh) rotate(105deg) scaleX(.65)}53%{transform:translate(-8px,43vh) rotate(205deg) scaleX(1)}78%{transform:translate(var(--drift),65vh) rotate(315deg) scaleX(.55);opacity:.8}100%{transform:translate(var(--drift),95vh) rotate(430deg);opacity:0}}@media(max-width:600px){.tb-falling-leaves{width:min(43vw,22svh)}}@media(prefers-reduced-motion:reduce){.tb-falling-leaves{display:none}}
